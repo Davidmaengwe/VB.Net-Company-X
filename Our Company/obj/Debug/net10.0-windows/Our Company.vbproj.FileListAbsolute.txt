@@ -1,0 +1,71 @@
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.vbproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our_Company.Form1.resources
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.vbproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.AssemblyInfo.vb
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.vbproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Our Company.exe
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Our Company.deps.json
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Our Company.runtimeconfig.json
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Our Company.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Our Company.pdb
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Azure.Core.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Azure.Identity.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\System.ClientModel.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\System.Memory.Data.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Comp.9E26F1A6.Up2Date
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\refint\Our Company.dll
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.pdb
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\Our Company.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\Our Company\Our Company\obj\Debug\net10.0-windows\ref\Our Company.dll
